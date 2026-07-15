@@ -1,0 +1,15 @@
+.venv/
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.pyc
+.env
+.env.example
+tests/
+infra/
+runtime_obsidian_export/
+runtime_obsidian_export.zip
+demo_data/uploads/
+VALIDATION.md
+DEPLOYMENT.md

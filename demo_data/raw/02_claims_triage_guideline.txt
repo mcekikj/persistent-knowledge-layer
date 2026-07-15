@@ -1,0 +1,28 @@
+DOCUMENT ID: INS-SYN-002
+TITLE: Synthetic Property Claim Triage Guideline
+VERSION: 2.0
+EFFECTIVE DATE: 2026-02-15
+CLASSIFICATION: Synthetic demonstration data only
+
+PURPOSE
+This guideline describes an imaginary first-notice-of-loss triage process for residential property claims. It is not a real operating procedure.
+
+TRIAGE LEVELS
+Level 1 - Standard: Minor visible damage, no safety concern, no continuing water entry, and estimated exposure below EUR 5,000.
+Level 2 - Priority: Continuing water entry, temporary accommodation may be needed, multiple rooms affected, or estimated exposure between EUR 5,000 and EUR 25,000.
+Level 3 - Urgent: Fire, structural instability, major flooding, possible injury, vulnerable customer circumstances, or estimated exposure above EUR 25,000.
+
+REQUIRED INITIAL INFORMATION
+- policy identifier and insured property identifier;
+- date and approximate time of loss;
+- reported cause of loss;
+- safety and habitability status;
+- photographs or video when safely available;
+- emergency mitigation already completed;
+- prior related losses known to the handler.
+
+AI ASSISTANCE
+An AI assistant may summarize the intake, identify missing information, suggest a provisional triage level, retrieve relevant policy passages, and create a checklist. It must not approve or deny coverage, determine fraud, or replace emergency instructions.
+
+ESCALATION
+Any safety concern, suspected structural issue, vulnerable customer situation, or uncertainty about urgent mitigation must be escalated to a human claims professional immediately.

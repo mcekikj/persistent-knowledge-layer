@@ -1,0 +1,50 @@
+DOCUMENT ID: INS-SYN-010
+TITLE: High-Wind Zone Classification Register
+VERSION: 2.0
+EFFECTIVE DATE: 2026-03-01
+OWNER: Catastrophe Risk / Portfolio Analytics
+CLASSIFICATION: Synthetic demonstration data only
+
+PURPOSE
+
+This register is the authoritative source for the High-Wind Zone classification used
+in Ostermere Mutual underwriting guidelines. Where any other document refers to zone
+H1, H2 or H3, the definition below governs.
+
+This answers a question that was previously ambiguous: several underwriting documents
+referenced "zone H3" without stating which system owned the classification. It is
+owned here.
+
+ZONE DEFINITIONS
+
+H1 - Standard exposure.
+     Modelled 50-year peak gust below 32 m/s.
+     No additional roof inspection requirement beyond the general guideline.
+
+H2 - Elevated exposure.
+     Modelled 50-year peak gust from 32 m/s up to but not including 38 m/s.
+     No additional roof inspection requirement at present. Under review.
+
+H3 - Severe exposure.
+     Modelled 50-year peak gust of 38 m/s or above, or a coastal band within
+     3 km of open water on an exposed aspect.
+     Additional roof inspection requirement applies. See INS-SYN-004.
+
+ASSIGNMENT
+
+Each insured property is assigned exactly one zone at quotation, based on the
+property geocode resolved against the synthetic hazard grid. The zone is stored on
+the risk record and is re-evaluated at renewal.
+
+REVISION HISTORY
+
+v1.0 (2025-06-01) - Initial two-zone model (Standard / Coastal). Did not contain H3.
+v2.0 (2026-03-01) - Three-zone model introduced. H3 defined. Zone assignment moved
+                    from postcode lookup to geocode resolution.
+
+IMPORTANT FOR HISTORIC CLAIMS
+
+Properties were not assigned an H1/H2/H3 zone before 1 March 2026. A claim with a date
+of loss before that date will have no zone recorded on the risk record at the time of
+the loss. Do not retrospectively apply an H3 classification to a risk that was written
+under the previous two-zone model without an underwriting referral.

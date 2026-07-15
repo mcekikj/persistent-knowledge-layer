@@ -1,0 +1,61 @@
+DOCUMENT ID: INS-SYN-021
+TITLE: Internal Note - Approved Surveyor Panel and Roof Evidence Standards
+VERSION: 1.1
+EFFECTIVE DATE: 2026-02-01
+OWNER: Underwriting Operations
+CLASSIFICATION: Synthetic demonstration data only
+
+PURPOSE
+
+This note sets out what counts as an acceptable roof inspection report, and who may
+produce one. It supports the Residential Roof Underwriting Guideline (INS-SYN-003) and
+the High-Wind Zone Underwriting Update (INS-SYN-004), which both require an inspection
+in defined circumstances but do not describe what a satisfactory inspection looks like.
+
+APPROVED SURVEYOR
+
+An inspection report is acceptable only where it was produced by a surveyor on the
+Ostermere approved panel, or by a surveyor holding an equivalent recognized
+qualification and professional indemnity cover.
+
+A report produced by the contractor who installed or repaired the roof is NOT acceptable
+as an independent inspection, because of the obvious conflict of interest. It may be
+accepted as evidence of the installation date.
+
+ACCEPTABLE EVIDENCE OF ROOF AGE
+
+The following establish the age of the primary roof covering:
+
+  - a dated installation invoice from a contractor;
+  - a dated building control completion certificate;
+  - a dated survey report identifying the covering as new at the time;
+  - geotagged and dated photographs, where the covering is clearly identifiable.
+
+The following do NOT establish roof age:
+
+  - the age of the building;
+  - the policyholder's recollection alone;
+  - an undated photograph;
+  - an estimate by the policyholder's contractor without supporting documentation.
+
+CONTENT OF A SATISFACTORY INSPECTION REPORT
+
+  - date of inspection and identity of the surveyor;
+  - identification of the covering type and estimated remaining service life;
+  - condition of the covering, flashings, fixings and any penetrations;
+  - evidence of previous repair, and whether it was carried out competently;
+  - for exposed-aspect properties, an assessment of fixing adequacy for the wind
+    loading at that location;
+  - photographs.
+
+VALIDITY
+
+An inspection report is accepted as current for 24 months from the date of inspection.
+After that it must be refreshed.
+
+NOTE ON CLM-1108
+
+The absence of an inspection report on a risk written before the zone model existed is
+not an evidence failure. No inspection was required at the time the risk was written.
+This note has been circulated because the point was raised in the referral on CLM-1108
+and was, on review, misunderstood by two colleagues.

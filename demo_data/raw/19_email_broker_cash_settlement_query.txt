@@ -1,0 +1,66 @@
+DOCUMENT ID: INS-SYN-019
+TITLE: Email - Broker query on cash settlement basis
+DATE: 2026-03-11
+CLASSIFICATION: Synthetic demonstration data only - all names are fictional
+
+----------------------------------------------------------------------
+From:    T. Quenholt (Quenholt Insurance Brokers)
+To:      Ostermere Mutual - Broker Support
+Subject: Hearthmere - clarification on cash settlement basis
+Date:    11 March 2026, 09:12
+----------------------------------------------------------------------
+
+Good morning,
+
+A client has asked me to explain how Hearthmere settles a building claim and I want to
+make sure I describe it correctly.
+
+My understanding from the older wording was that you settle on a "cash settlement
+basis", i.e. the depreciated value, and that is the end of it. A colleague tells me this
+changed at the start of the year and that there is now some kind of depreciation
+holdback that can be released later.
+
+Could you confirm which of these is right? The terms I have seen used across your
+documentation are, as far as I can tell:
+
+  - cash settlement basis
+  - actual cash value
+  - depreciated value
+  - ACV
+  - depreciation holdback
+  - recoverable depreciation
+
+I genuinely cannot tell whether these are six things, or two things, or one thing
+described six ways. My client is going to ask me a very simple question and I would like
+to give a very simple answer.
+
+Tom Quenholt
+
+----------------------------------------------------------------------
+From:    Ostermere Mutual - Broker Support
+To:      T. Quenholt (Quenholt Insurance Brokers)
+Subject: RE: Hearthmere - clarification on cash settlement basis
+Date:    11 March 2026, 14:30
+----------------------------------------------------------------------
+
+Tom,
+
+They are two things described six ways, and you are not the first person to ask.
+
+"Cash settlement basis", "actual cash value", "depreciated value" and "ACV" all refer to
+the same thing: the replacement cost less applicable depreciation. ACV is the term used
+in the current wording. The others are legacy or colloquial.
+
+"Depreciation holdback" and "recoverable depreciation" also refer to the same thing: the
+depreciation amount that was withheld from the initial payment and that may be released
+once acceptable repair evidence is provided. "Recoverable depreciation" is the term in
+the current wording.
+
+Your colleague is right that this changed. Under the previous overview (v1.1, in force to
+31 December 2025) settlement was on an ACV basis and depreciation was not recoverable.
+Under v1.2, in force from 1 January 2026, an initial ACV payment may be supplemented by
+recoverable depreciation against repair evidence.
+
+Which version applies depends on the date of loss, not on today's date.
+
+Broker Support

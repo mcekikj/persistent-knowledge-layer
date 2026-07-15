@@ -1,0 +1,124 @@
+### Health
+GET http://localhost:8000/health
+
+### The contradiction register — the point of the whole demo
+GET http://localhost:8000/wiki/contradictions
+
+### Only the unresolved ones
+GET http://localhost:8000/wiki/contradictions?status=unresolved
+
+### THE LOAD-BEARING DEMO
+# Two current documents disagree. Neither supersedes the other.
+# The system returns BOTH statements, names the owner, and gives NO answer.
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "Is trace and access covered under Hearthmere?",
+  "mode": "wiki",
+  "top_k": 6
+}
+
+### TEMPORAL SCOPING — a rule that had not taken effect yet
+# CLM-1108: date of loss 2026-02-20. The H3 rule took effect 2026-03-01.
+# INS-SYN-004 must NOT come back. The roof was 18 years old, under the
+# general 20-year threshold. No requirement was breached.
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "What roof inspection threshold applied to this property?",
+  "mode": "evidence",
+  "top_k": 10,
+  "as_of": "2026-02-20"
+}
+
+### TEMPORAL SCOPING, IN REVERSE — a superseded doc still governs an older loss
+# Policy v1.1 (INS-SYN-009) is superseded today, but it governed losses in 2025,
+# when depreciation was NOT recoverable. It comes back marked in_force_at_as_of.
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "What is the settlement basis and is depreciation recoverable?",
+  "mode": "evidence",
+  "top_k": 10,
+  "as_of": "2025-08-01"
+}
+
+### SCOPED RULE — the number never travels without its qualifier
+GET http://localhost:8000/wiki/h3-roof-inspection-threshold
+
+### The scoped rule, via query
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "Compare the general roof inspection threshold with the H3 update and show the supporting sources.",
+  "mode": "hybrid",
+  "top_k": 6
+}
+
+### ENTITY RESOLUTION — a broker's synonym reaches the canonical concept
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "What is the cash settlement basis?",
+  "mode": "wiki",
+  "top_k": 5
+}
+
+### The contested concept itself — status and confidence
+GET http://localhost:8000/wiki/trace-and-access
+
+### MULTI-HOP — why was CLM-1042 triaged Level 1?
+POST http://localhost:8000/query
+Content-Type: application/json
+
+{
+  "question": "Why was claim CLM-1042 triaged as Level 1 and what is the relationship to the water damage cover?",
+  "mode": "hybrid",
+  "top_k": 8
+}
+
+### Browse the wiki by type
+GET http://localhost:8000/wiki?item_type=decision
+
+###
+GET http://localhost:8000/wiki?item_type=open_question
+
+###
+GET http://localhost:8000/wiki?item_type=concept
+
+### Ingest a document — watch entity resolution avoid a duplicate page
+POST http://localhost:8000/ingest/text
+Content-Type: application/json
+
+{
+  "document_id": "INS-SYN-DEMO",
+  "title": "Broker note on depreciated value",
+  "text": "This synthetic note repeats that the actual cash value is the replacement cost less depreciation. It refers to roof age and to human review throughout.",
+  "effective_date": "2026-06-01"
+}
+
+### Regenerate the Obsidian vault from the structured store
+POST http://localhost:8000/export/obsidian
+
+### Download it as a zip
+POST http://localhost:8000/export/obsidian.zip
+
+### Cost model — change the assumptions and watch the break-even move
+POST http://localhost:8000/cost-estimate
+Content-Type: application/json
+
+{
+  "documents": 50,
+  "average_document_tokens": 6000,
+  "questions": 1000,
+  "rag_context_tokens_per_question": 6000,
+  "wiki_context_tokens_per_question": 1350,
+  "verification_share": 0.25,
+  "verification_tokens": 1500,
+  "compilation_multiplier": 1.67
+}

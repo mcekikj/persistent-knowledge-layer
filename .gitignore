@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets - never commit real endpoints or keys; .env.example carries the placeholders
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+runtime_obsidian_export/
+runtime_obsidian_export.zip
+demo_data/uploads/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+
+# Local documents
+*.docx

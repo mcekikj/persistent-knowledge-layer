@@ -1,0 +1,63 @@
+DOCUMENT ID: INS-SYN-018
+TITLE: Email thread - Rationale for the H3 roof inspection threshold
+DATE: 2026-01-22
+CLASSIFICATION: Synthetic demonstration data only - all names and figures are fictional
+
+----------------------------------------------------------------------
+From:    E. Vasquez (Portfolio Analytics)
+To:      D. Lindqvist (Head of Property Underwriting)
+Cc:      M. Oyelaran (Catastrophe Risk)
+Subject: Re: Roof threshold for the new severe-wind zone
+Date:    22 January 2026, 16:41
+----------------------------------------------------------------------
+
+Dagny,
+
+Answering your question properly, because I think the number is going to get quoted
+back at us for years and I would rather it be quoted with the reasoning attached.
+
+We looked at 7 years of synthetic portfolio loss data for coastal and exposed-aspect
+properties. The finding is not that older roofs fail more often. That is true
+everywhere and the general 20-year threshold already handles it.
+
+The finding is that in the severe-wind band, the loss curve turns much earlier. Between
+15 and 20 years, the frequency of a total or near-total covering displacement in the
+severe band is roughly 3.4x the frequency in the standard band at the same roof age.
+Below 15 years the two bands look broadly similar. Above 20 years both are bad.
+
+So the interesting window is precisely 15 to 20 years, and only in the severe band. That
+is where we are blind today: those roofs are inside the general threshold, so we never
+ask for an inspection, and they are the ones displacing.
+
+Hence 15 years, and hence H3 only. It is not a view that 15-year-old roofs are
+generally unsafe. It is a view that a 15-year-old roof in a 38 m/s gust environment on
+an exposed aspect is a different risk from the same roof inland, and our current
+threshold cannot see the difference.
+
+Two things I want on the record:
+
+1. Please do not let this become a general 15-year rule. If someone reads the update
+   without the zone qualifier they will apply it to the whole book, we will demand
+   inspections on tens of thousands of perfectly ordinary roofs, and the broker
+   complaints will be entirely justified.
+
+2. The threshold is for NEW BUSINESS. We are not going to retro-fit an inspection
+   requirement onto in-force policies written before the zone model existed. Those
+   risks were underwritten correctly under the rules that applied at the time.
+
+Elena
+
+----------------------------------------------------------------------
+From:    D. Lindqvist (Head of Property Underwriting)
+To:      E. Vasquez (Portfolio Analytics)
+Subject: Re: Roof threshold for the new severe-wind zone
+Date:    22 January 2026, 17:58
+----------------------------------------------------------------------
+
+Understood, and agreed on both.
+
+I will make sure the guideline update carries the scope explicitly. My worry is exactly
+your point 1 — the update will be a short document, people will read the number and not
+the qualifier, and in eighteen months nobody will remember why it is 15.
+
+Dagny

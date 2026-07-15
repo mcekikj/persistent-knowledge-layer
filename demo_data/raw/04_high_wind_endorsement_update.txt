@@ -1,0 +1,17 @@
+DOCUMENT ID: INS-SYN-004
+TITLE: High-Wind Zone Underwriting Update
+VERSION: 1.1
+EFFECTIVE DATE: 2026-03-01
+CLASSIFICATION: Synthetic demonstration data only
+
+BACKGROUND
+Following an imaginary internal portfolio review, Ostermere Mutual introduced an additional inspection threshold for properties classified as High-Wind Zone H3.
+
+UPDATED RULE
+For new Hearthmere business in zone H3, a roof inspection is normally requested when the primary roof covering is more than 15 years old. Outside zone H3, the standard threshold remains more than 20 years old unless another risk factor justifies earlier inspection.
+
+INTERPRETATION
+This update narrows, but does not fully replace, the Residential Roof Underwriting Guideline. The system should preserve both rules, record the scope of the update, and avoid presenting 15 years as a universal threshold.
+
+CONTROL
+Any automated rule extraction must retain the effective date, geographic scope, source document, and relationship to the previous guideline.

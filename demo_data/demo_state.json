@@ -1,0 +1,1080 @@
+{
+  "workspace_id": "ostermere-insurance-demo",
+  "generated_note": "Synthetic wiki state for the Ostermere Mutual demonstration. Every object is derived from a document in demo_data/raw and carries its provenance.",
+  "sources": [
+    {
+      "id": "INS-SYN-001",
+      "type": "source",
+      "title": "Ostermere Hearthmere Policy Overview",
+      "summary": "Current policy overview (v1.2). Defines RCV, ACV and recoverable depreciation, potentially covered sudden water damage, wind and roof evaluation factors, and mandatory human review.",
+      "path": "01_home_policy_overview.md",
+      "doc_class": "policy",
+      "version": "1.2",
+      "effective_date": "2026-01-01",
+      "status": "current",
+      "supersedes": "INS-SYN-009"
+    },
+    {
+      "id": "INS-SYN-002",
+      "type": "source",
+      "title": "Synthetic Property Claim Triage Guideline",
+      "summary": "Defines standard, priority and urgent triage levels, required intake information, AI boundaries and escalation controls.",
+      "path": "02_claims_triage_guideline.txt",
+      "doc_class": "claims",
+      "version": "2.0",
+      "effective_date": "2026-02-15",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-003",
+      "type": "source",
+      "title": "Residential Roof Underwriting Guideline",
+      "summary": "Defines the general roof inspection threshold above 20 years and acceptable evidence. Narrowed, but not replaced, by INS-SYN-004 within zone H3.",
+      "path": "03_underwriting_guideline.md",
+      "doc_class": "underwriting",
+      "version": "1.0",
+      "effective_date": "2025-06-01",
+      "status": "current-narrowed"
+    },
+    {
+      "id": "INS-SYN-004",
+      "type": "source",
+      "title": "High-Wind Zone Underwriting Update",
+      "summary": "Defines a 15-year inspection threshold for new business in zone H3 while preserving the 20-year general threshold everywhere else.",
+      "path": "04_high_wind_endorsement_update.txt",
+      "doc_class": "underwriting",
+      "version": "1.1",
+      "effective_date": "2026-03-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-005",
+      "type": "source",
+      "title": "Synthetic Claim Case Notes - CLM-1042",
+      "summary": "Sudden supply-connector failure causing localized water damage. Provisional Level 1 triage. Raises the trace-and-access question and the failed-component boundary.",
+      "path": "05_claim_case_notes.md",
+      "doc_class": "claim",
+      "effective_date": "2026-04-18",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-006",
+      "type": "source",
+      "title": "Hearthmere Customer FAQ",
+      "summary": "Customer-facing explanations of emergency mitigation, ACV and recoverable depreciation sequencing, AI limitations and the relevance of roof age.",
+      "path": "06_customer_faq.txt",
+      "doc_class": "customer",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-007",
+      "type": "source",
+      "title": "Hearthmere Policy Wording - Section 4 - Escape of Water",
+      "summary": "Clause-level wording for escape of water. Defines the sudden-and-accidental trigger, the wear-and-tear and continuous-seepage exclusions, and separates the failed component from the resulting damage. Defers the trace-and-access limit to the schedule.",
+      "path": "07_policy_wording_escape_of_water.md",
+      "doc_class": "policy-wording",
+      "version": "1.2",
+      "effective_date": "2026-01-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-008",
+      "type": "source",
+      "title": "Hearthmere Endorsement Catalogue",
+      "summary": "Lists optional endorsements. States that trace and access (HS-TA-01) is an optional endorsement at EUR 5,000 for EUR 24 premium, payable only where it appears on the schedule.",
+      "path": "08_endorsement_catalogue.md",
+      "doc_class": "product",
+      "version": "3.1",
+      "effective_date": "2026-01-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-009",
+      "type": "source",
+      "title": "Ostermere Hearthmere Policy Overview (v1.1 - SUPERSEDED)",
+      "summary": "Superseded policy overview. Settlement was on an ACV basis with depreciation NOT recoverable. Retained because it governs losses occurring before 1 January 2026.",
+      "path": "09_policy_overview_v1_1_superseded.md",
+      "doc_class": "policy",
+      "version": "1.1",
+      "effective_date": "2025-01-01",
+      "status": "superseded",
+      "superseded_by": "INS-SYN-001",
+      "superseded_on": "2026-01-01"
+    },
+    {
+      "id": "INS-SYN-010",
+      "type": "source",
+      "title": "High-Wind Zone Classification Register",
+      "summary": "Authoritative owner of the H1/H2/H3 classification. Defines the zones by modelled peak gust and coastal exposure. Records that no zone was assigned to any property before 1 March 2026.",
+      "path": "10_high_wind_zone_register.txt",
+      "doc_class": "reference-data",
+      "version": "2.0",
+      "effective_date": "2026-03-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-011",
+      "type": "source",
+      "title": "Underwriting Referral Matrix",
+      "summary": "Defines mandatory referral triggers and the boundary of automated recommendation in underwriting. Requires that a conflict between two guidelines be referred, not silently resolved.",
+      "path": "11_underwriting_referral_matrix.md",
+      "doc_class": "underwriting",
+      "version": "1.3",
+      "effective_date": "2026-02-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-012",
+      "type": "source",
+      "title": "Claims Handling Manual - Chapter 7 - Water Damage",
+      "summary": "Operational handling of escape-of-water claims. States that trace-and-access costs are covered AS STANDARD up to EUR 5,000 without referral. Distinguishes sudden failure from continuous seepage.",
+      "path": "12_claims_manual_water_damage.md",
+      "doc_class": "claims",
+      "version": "4.0",
+      "effective_date": "2025-11-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-013",
+      "type": "source",
+      "title": "Synthetic Claim Case Notes - CLM-1108",
+      "summary": "Storm displacement of roof covering. Loss date 20 February 2026, before the H3 rule took effect, on a policy written before the zone model existed. The 18-year roof is below the general threshold and above the H3 threshold.",
+      "path": "13_claim_case_notes_clm_1108.md",
+      "doc_class": "claim",
+      "effective_date": "2026-02-20",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-014",
+      "type": "source",
+      "title": "Synthetic Claim Case Notes - CLM-1155",
+      "summary": "Perished shower sealant with evidence of prolonged seepage. Appears to fall outside the escape-of-water cover. Contrasts directly with CLM-1042 on the sudden-failure test.",
+      "path": "14_claim_case_notes_clm_1155.md",
+      "doc_class": "claim",
+      "effective_date": "2026-05-02",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-015",
+      "type": "source",
+      "title": "Veyland Circular 2026/03 - Automated Decision Support in Insurance",
+      "summary": "Fictional regulatory circular. Requires meaningful human involvement, traceability of derived summaries to sources, retention of superseded versions, and forbids an automated system from resolving the firm's own internal inconsistencies.",
+      "path": "15_veyland_circular_automated_decisions.txt",
+      "doc_class": "regulatory",
+      "effective_date": "2026-04-01",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-016",
+      "type": "source",
+      "title": "Fair Claims Handling Standard",
+      "summary": "Ostermere's internal implementation of Veyland Circular 2026/03. Defines the Human Validation Point and enumerates what automated systems may and may not do.",
+      "path": "16_fair_claims_handling_standard.md",
+      "doc_class": "compliance",
+      "version": "2.1",
+      "effective_date": "2026-04-15",
+      "status": "current",
+      "implements": "INS-SYN-015"
+    },
+    {
+      "id": "INS-SYN-017",
+      "type": "source",
+      "title": "Knowledge Provenance and Retention Standard",
+      "summary": "Governs derived knowledge. Derived artifacts are never sources, must carry provenance, must be marked stale when a source is superseded, and conflicts must be recorded as first-class objects rather than resolved automatically.",
+      "path": "17_knowledge_provenance_standard.md",
+      "doc_class": "compliance",
+      "version": "1.0",
+      "effective_date": "2026-01-15",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-018",
+      "type": "source",
+      "title": "Email thread - Rationale for the H3 roof inspection threshold",
+      "summary": "Portfolio Analytics explains WHY the H3 threshold is 15 years: between 15 and 20 years, covering displacement in the severe-wind band runs about 3.4x the standard band. Explicitly warns against generalizing the rule and against retro-fitting it onto in-force policies.",
+      "path": "18_email_h3_threshold_rationale.txt",
+      "doc_class": "email",
+      "effective_date": "2026-01-22",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-019",
+      "type": "source",
+      "title": "Email - Broker query on cash settlement basis",
+      "summary": "A broker lists six terms used across Ostermere documentation and asks whether they are six things or one. Broker Support confirms they are two concepts under six names, and that the applicable version depends on the date of loss.",
+      "path": "19_email_broker_cash_settlement_query.txt",
+      "doc_class": "email",
+      "effective_date": "2026-03-11",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-020",
+      "type": "source",
+      "title": "Minutes - Claims AI Working Group",
+      "summary": "Records the trace-and-access contradiction as formally UNRESOLVED with an accountable owner, decides the assistant may propose but never assign a triage level, and requires superseded documents to remain retrievable but visibly marked.",
+      "path": "20_meeting_minutes_claims_ai_working_group.md",
+      "doc_class": "minutes",
+      "effective_date": "2026-05-06",
+      "status": "current"
+    },
+    {
+      "id": "INS-SYN-021",
+      "type": "source",
+      "title": "Internal Note - Approved Surveyor Panel and Roof Evidence Standards",
+      "summary": "Defines what counts as an acceptable roof inspection report and who may produce one. Excludes the installing contractor as an independent inspector. Confirms that the absence of a report on a pre-zone-model risk is not an evidence failure.",
+      "path": "21_surveyor_panel_evidence_note.txt",
+      "doc_class": "underwriting",
+      "version": "1.1",
+      "effective_date": "2026-02-01",
+      "status": "current"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "replacement-cost-value",
+      "type": "concept",
+      "title": "Replacement Cost Value",
+      "summary": "The cost of repairing or replacing damaged property with materials of comparable kind and quality, without deduction for depreciation, subject to policy terms and limits.",
+      "aliases": ["RCV"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-006", "INS-SYN-009"],
+      "confidence": 0.96,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "actual-cash-value",
+      "type": "concept",
+      "title": "Actual Cash Value",
+      "summary": "Replacement cost less applicable depreciation. Under the current policy (v1.2) it may form an initial payment basis that is later supplemented by recoverable depreciation. Under the superseded v1.1 it was the final settlement and depreciation was not recoverable.",
+      "aliases": ["ACV", "cash settlement basis", "depreciated value"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-006", "INS-SYN-009", "INS-SYN-019"],
+      "confidence": 0.96,
+      "status": "stable",
+      "alias_note": "The aliases were consolidated after INS-SYN-019, in which a broker listed six terms and asked whether they were six concepts. They are two. Without alias resolution this concept fragments into four pages.",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "recoverable-depreciation",
+      "type": "concept",
+      "title": "Recoverable Depreciation",
+      "summary": "The depreciation withheld from an initial ACV payment, which may be released once acceptable repair or replacement evidence is provided. Introduced by policy overview v1.2 with effect from 1 January 2026. It did not exist under v1.1.",
+      "aliases": ["depreciation holdback"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-006", "INS-SYN-019"],
+      "confidence": 0.92,
+      "status": "stable",
+      "effective_from": "2026-01-01",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "sudden-accidental-water-damage",
+      "type": "concept",
+      "title": "Sudden and Accidental Water Damage",
+      "summary": "Escape of water from a fixed plumbing or heating installation, a connected appliance or a fixed sanitary fitting, where the failure is sudden and accidental. The test is whether a datable failure event occurred, not whether the failed part was in good condition.",
+      "aliases": ["escape of water", "sudden water escape"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-005", "INS-SYN-006", "INS-SYN-007", "INS-SYN-012"],
+      "confidence": 0.93,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "continuous-seepage",
+      "type": "concept",
+      "title": "Continuous Seepage",
+      "summary": "Repeated or continuous leaking, seepage or overflow over a period of weeks or months. Excluded under the policy wording. Indicated by tide marks, multiple drying rings, mould growth and decayed timber, and by the absence of any datable failure event.",
+      "aliases": ["gradual seepage", "long-term leakage"],
+      "source_ids": ["INS-SYN-007", "INS-SYN-012", "INS-SYN-014"],
+      "confidence": 0.9,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "wear-and-tear-exclusion",
+      "type": "concept",
+      "title": "Wear and Tear Exclusion",
+      "summary": "The failed component itself is excluded where it failed through corrosion, perishing or gradual deterioration. Critically, this exclusion applies to the component, not to the resulting water damage, which is assessed separately and may be covered.",
+      "aliases": ["wear and tear", "gradual deterioration"],
+      "source_ids": ["INS-SYN-007", "INS-SYN-012", "INS-SYN-005"],
+      "confidence": 0.91,
+      "status": "stable",
+      "misreading_warning": "The most common error is to decline an entire claim because the failed component is excluded. INS-SYN-012 7.4 explicitly forbids this.",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "trace-and-access",
+      "type": "concept",
+      "title": "Trace and Access",
+      "summary": "The cost of removing and reinstating part of the building in order to locate the source of an escape of water, and making good afterwards. THE COVERAGE BASIS IS CURRENTLY CONTESTED: the Claims Handling Manual treats it as standard cover up to EUR 5,000, while the Endorsement Catalogue treats it as an optional paid endorsement. See the contradiction record.",
+      "aliases": ["trace and access costs", "HS-TA-01"],
+      "source_ids": ["INS-SYN-007", "INS-SYN-008", "INS-SYN-012", "INS-SYN-014", "INS-SYN-020"],
+      "confidence": 0.45,
+      "status": "contested",
+      "contradiction_ids": ["con-001"],
+      "handling_note": "Pending resolution, no figure may be communicated to a policyholder or broker. All trace-and-access questions are referred.",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "roof-age-risk",
+      "type": "concept",
+      "title": "Roof Age Risk",
+      "summary": "The age of the primary roof covering is an underwriting evidence trigger and a condition indicator. The general inspection threshold is above 20 years. Within zone H3, and for new business only, it is above 15 years. Roof age alone never establishes the cause of a loss.",
+      "aliases": ["roof age", "roof covering age"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-003", "INS-SYN-004", "INS-SYN-006", "INS-SYN-013", "INS-SYN-018"],
+      "confidence": 0.94,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "high-wind-zone-classification",
+      "type": "concept",
+      "title": "High-Wind Zone Classification",
+      "summary": "The H1/H2/H3 exposure classification, owned by the High-Wind Zone Classification Register. Assigned per property at quotation from the geocode, re-evaluated at renewal. No property carried a zone before 1 March 2026, when the three-zone model replaced the previous two-zone model.",
+      "aliases": ["wind zone", "H1", "H2", "hazard zone"],
+      "source_ids": ["INS-SYN-010"],
+      "confidence": 0.97,
+      "status": "stable",
+      "ownership_note": "This concept exists to answer a question that was previously open: which system owns the zone classification. The register does.",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "high-wind-zone-h3",
+      "type": "concept",
+      "title": "High-Wind Zone H3",
+      "summary": "The severe-exposure band: modelled 50-year peak gust of 38 m/s or above, or a coastal band within 3 km of open water on an exposed aspect. New Hearthmere business in H3 requires a roof inspection above 15 years rather than above 20.",
+      "aliases": ["H3", "zone H3", "severe wind zone"],
+      "source_ids": ["INS-SYN-004", "INS-SYN-010", "INS-SYN-013", "INS-SYN-018"],
+      "confidence": 0.98,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "roof-inspection-report",
+      "type": "concept",
+      "title": "Roof Inspection Report",
+      "summary": "The evidence artifact that satisfies an inspection requirement. Must be produced by an approved surveyor, must cover covering condition, flashings, fixings and previous repair, and is valid for 24 months. A report by the contractor who installed the roof is not acceptable as an independent inspection.",
+      "aliases": ["inspection report", "surveyor report"],
+      "source_ids": ["INS-SYN-003", "INS-SYN-021"],
+      "confidence": 0.93,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "approved-surveyor",
+      "type": "concept",
+      "title": "Approved Surveyor",
+      "summary": "A surveyor on the Ostermere panel, or holding an equivalent recognized qualification and professional indemnity cover. Independence is the point: the installing contractor is excluded because of the conflict of interest, though their invoice may still evidence the installation date.",
+      "aliases": ["panel surveyor"],
+      "source_ids": ["INS-SYN-021"],
+      "confidence": 0.95,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "underwriting-referral",
+      "type": "concept",
+      "title": "Underwriting Referral",
+      "summary": "The escalation of a case to a senior underwriter. Mandatory where the roof exceeds the applicable threshold without a satisfactory report, on high sums insured, on claims frequency, and - importantly - wherever an automated recommendation conflicts with a guideline or two guidelines conflict with each other.",
+      "aliases": ["referral"],
+      "source_ids": ["INS-SYN-011", "INS-SYN-013"],
+      "confidence": 0.94,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "claim-triage-level",
+      "type": "concept",
+      "title": "Claim Triage Level",
+      "summary": "The urgency classification applied at first notice of loss: Level 1 Standard, Level 2 Priority, Level 3 Urgent. It determines speed of response. The AI assistant may propose a level and must show the supporting intake evidence, but may not assign one - including Level 1.",
+      "aliases": ["triage level", "triage"],
+      "source_ids": ["INS-SYN-002", "INS-SYN-005", "INS-SYN-013", "INS-SYN-014", "INS-SYN-020"],
+      "confidence": 0.95,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "human-validation-point",
+      "type": "concept",
+      "title": "Human Validation Point",
+      "summary": "A named workflow step at which an authorized professional reviews an automated recommendation together with the underlying evidence, and may adopt, modify or reject it. It is only valid if the reviewer can see the evidence, has authority to differ, has proportionate time, and records the reason. A confirm button on a screen showing only a conclusion does not qualify.",
+      "aliases": ["human review", "human in the loop", "meaningful human involvement"],
+      "source_ids": ["INS-SYN-001", "INS-SYN-002", "INS-SYN-003", "INS-SYN-006", "INS-SYN-015", "INS-SYN-016", "INS-SYN-020"],
+      "confidence": 0.99,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "automated-decision-boundary",
+      "type": "concept",
+      "title": "Automated Decision Boundary",
+      "summary": "The line between what an automated system may do (summarize, retrieve, identify gaps, propose, flag conflicts, draft) and what it may not (determine coverage, decline, assess fraud, rate a risk, resolve an internal conflict, or tell a customer a decision has been made).",
+      "aliases": ["AI boundary", "automation boundary"],
+      "source_ids": ["INS-SYN-002", "INS-SYN-011", "INS-SYN-015", "INS-SYN-016", "INS-SYN-020"],
+      "confidence": 0.97,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "provenance-requirement",
+      "type": "concept",
+      "title": "Provenance Requirement",
+      "summary": "Every derived statement must be traceable to the source document and version it came from. A generated summary is not a source and may never be cited as one. An artifact whose sources cannot be identified is deleted, not corrected.",
+      "aliases": ["provenance", "traceability"],
+      "source_ids": ["INS-SYN-015", "INS-SYN-016", "INS-SYN-017"],
+      "confidence": 0.98,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "effective-date-scoping",
+      "type": "concept",
+      "title": "Effective Date Scoping",
+      "summary": "A rule applies to events within its temporal scope. A claim is assessed against the documentation in force at its date of loss, not the documentation in force today. Recency is not applicability - this is the single most reliable way for a retrieval system to be confidently wrong.",
+      "aliases": ["temporal scope", "date of loss rule"],
+      "source_ids": ["INS-SYN-004", "INS-SYN-009", "INS-SYN-012", "INS-SYN-013", "INS-SYN-015", "INS-SYN-016", "INS-SYN-018", "INS-SYN-019", "INS-SYN-020"],
+      "confidence": 0.96,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    },
+    {
+      "id": "superseded-source",
+      "type": "concept",
+      "title": "Superseded Source",
+      "summary": "A document replaced by a later version, marked with its successor and the date of supersession. Superseded documents remain retrievable because losses that occurred while they were in force are still assessed against them. Any result drawn from one must be visibly marked.",
+      "aliases": ["superseded document", "prior version"],
+      "source_ids": ["INS-SYN-009", "INS-SYN-016", "INS-SYN-017", "INS-SYN-020"],
+      "confidence": 0.95,
+      "status": "stable",
+      "last_validated_at": "2026-05-06"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-001",
+      "type": "relationship",
+      "source_id": "actual-cash-value",
+      "target_id": "replacement-cost-value",
+      "relation": "derived_from",
+      "reason": "ACV is replacement cost less applicable depreciation.",
+      "source_ids": ["INS-SYN-001", "INS-SYN-007"],
+      "confidence": 0.97
+    },
+    {
+      "id": "rel-002",
+      "type": "relationship",
+      "source_id": "recoverable-depreciation",
+      "target_id": "actual-cash-value",
+      "relation": "may_supplement",
+      "reason": "Recoverable depreciation may be released against an initial ACV payment once repair evidence is accepted. Only under policy v1.2 onwards.",
+      "source_ids": ["INS-SYN-001", "INS-SYN-006", "INS-SYN-019"],
+      "confidence": 0.94
+    },
+    {
+      "id": "rel-003",
+      "type": "relationship",
+      "source_id": "high-wind-zone-h3",
+      "target_id": "roof-age-risk",
+      "relation": "narrows_rule_for",
+      "reason": "The H3 threshold changes the inspection trigger from above 20 years to above 15 years, but only within H3 and only for new business.",
+      "source_ids": ["INS-SYN-003", "INS-SYN-004"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-004",
+      "type": "relationship",
+      "source_id": "sudden-accidental-water-damage",
+      "target_id": "human-validation-point",
+      "relation": "requires_validation_by",
+      "reason": "Whether a given loss engages the sudden-and-accidental cover is a coverage determination, reserved to an authorized claims professional.",
+      "source_ids": ["INS-SYN-001", "INS-SYN-005", "INS-SYN-016"],
+      "confidence": 0.98
+    },
+    {
+      "id": "rel-005",
+      "type": "relationship",
+      "source_id": "high-wind-zone-h3",
+      "target_id": "high-wind-zone-classification",
+      "relation": "part_of",
+      "reason": "H3 is the severe band of the three-zone classification owned by the register.",
+      "source_ids": ["INS-SYN-010"],
+      "confidence": 0.99
+    },
+    {
+      "id": "rel-006",
+      "type": "relationship",
+      "source_id": "high-wind-zone-classification",
+      "target_id": "effective-date-scoping",
+      "relation": "constrained_by",
+      "reason": "No property carried an H1/H2/H3 zone before 1 March 2026. The classification cannot be applied retrospectively to a risk written under the previous two-zone model.",
+      "source_ids": ["INS-SYN-010", "INS-SYN-013", "INS-SYN-018"],
+      "confidence": 0.95
+    },
+    {
+      "id": "rel-007",
+      "type": "relationship",
+      "source_id": "continuous-seepage",
+      "target_id": "sudden-accidental-water-damage",
+      "relation": "contrasts_with",
+      "reason": "They are the two sides of the coverage test. The distinguishing question is whether a datable failure event occurred, not whether deterioration is present - deterioration is present in both CLM-1042 and CLM-1155.",
+      "source_ids": ["INS-SYN-007", "INS-SYN-012", "INS-SYN-005", "INS-SYN-014"],
+      "confidence": 0.92
+    },
+    {
+      "id": "rel-008",
+      "type": "relationship",
+      "source_id": "wear-and-tear-exclusion",
+      "target_id": "sudden-accidental-water-damage",
+      "relation": "scoped_exception_to",
+      "reason": "The exclusion bites on the failed component only. The resulting water damage is assessed separately under the sudden-and-accidental cover and may be payable even though the component is not.",
+      "source_ids": ["INS-SYN-007", "INS-SYN-012"],
+      "confidence": 0.93
+    },
+    {
+      "id": "rel-009",
+      "type": "relationship",
+      "source_id": "trace-and-access",
+      "target_id": "sudden-accidental-water-damage",
+      "relation": "applies_to",
+      "reason": "Trace-and-access costs arise only where they are incurred in locating the source of a covered escape of water.",
+      "source_ids": ["INS-SYN-007", "INS-SYN-012"],
+      "confidence": 0.9
+    },
+    {
+      "id": "rel-010",
+      "type": "relationship",
+      "source_id": "trace-and-access",
+      "target_id": "human-validation-point",
+      "relation": "requires_validation_by",
+      "reason": "The coverage basis is contested and unresolved. Every trace-and-access question is referred; no figure may be quoted.",
+      "source_ids": ["INS-SYN-020"],
+      "confidence": 0.99
+    },
+    {
+      "id": "rel-011",
+      "type": "relationship",
+      "source_id": "roof-inspection-report",
+      "target_id": "roof-age-risk",
+      "relation": "satisfies_requirement_of",
+      "reason": "The inspection triggered by roof age is discharged by a satisfactory report.",
+      "source_ids": ["INS-SYN-003", "INS-SYN-021"],
+      "confidence": 0.94
+    },
+    {
+      "id": "rel-012",
+      "type": "relationship",
+      "source_id": "approved-surveyor",
+      "target_id": "roof-inspection-report",
+      "relation": "required_for",
+      "reason": "Only an approved surveyor can produce an acceptable report. The installing contractor is excluded for independence.",
+      "source_ids": ["INS-SYN-021"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-013",
+      "type": "relationship",
+      "source_id": "underwriting-referral",
+      "target_id": "roof-age-risk",
+      "relation": "triggered_by",
+      "reason": "A roof over the applicable threshold with no satisfactory report is a mandatory referral trigger.",
+      "source_ids": ["INS-SYN-011"],
+      "confidence": 0.95
+    },
+    {
+      "id": "rel-014",
+      "type": "relationship",
+      "source_id": "underwriting-referral",
+      "target_id": "automated-decision-boundary",
+      "relation": "enforces",
+      "reason": "Where an automated recommendation conflicts with a guideline, or two guidelines conflict, the matter is referred rather than resolved by the system.",
+      "source_ids": ["INS-SYN-011", "INS-SYN-015"],
+      "confidence": 0.95
+    },
+    {
+      "id": "rel-015",
+      "type": "relationship",
+      "source_id": "automated-decision-boundary",
+      "target_id": "human-validation-point",
+      "relation": "depends_on",
+      "reason": "The boundary is only real if a meaningful Human Validation Point exists downstream of every automated recommendation.",
+      "source_ids": ["INS-SYN-015", "INS-SYN-016"],
+      "confidence": 0.97
+    },
+    {
+      "id": "rel-016",
+      "type": "relationship",
+      "source_id": "claim-triage-level",
+      "target_id": "automated-decision-boundary",
+      "relation": "constrained_by",
+      "reason": "The assistant may propose a triage level and must show the evidence, but may not assign one, including Level 1.",
+      "source_ids": ["INS-SYN-016", "INS-SYN-020"],
+      "confidence": 0.97
+    },
+    {
+      "id": "rel-017",
+      "type": "relationship",
+      "source_id": "provenance-requirement",
+      "target_id": "superseded-source",
+      "relation": "requires",
+      "reason": "Traceability is only meaningful if the version of the source as it stood at derivation time is still retrievable.",
+      "source_ids": ["INS-SYN-015", "INS-SYN-017"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-018",
+      "type": "relationship",
+      "source_id": "effective-date-scoping",
+      "target_id": "superseded-source",
+      "relation": "depends_on",
+      "reason": "A loss is assessed against the documentation in force at its date of loss, which requires the superseded version to still exist and be identifiable.",
+      "source_ids": ["INS-SYN-009", "INS-SYN-012", "INS-SYN-020"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-019",
+      "type": "relationship",
+      "source_id": "recoverable-depreciation",
+      "target_id": "effective-date-scoping",
+      "relation": "constrained_by",
+      "reason": "Recoverable depreciation exists only for losses on or after 1 January 2026. For an earlier loss, policy v1.1 applies and depreciation was not recoverable.",
+      "source_ids": ["INS-SYN-009", "INS-SYN-012", "INS-SYN-019"],
+      "confidence": 0.95
+    },
+    {
+      "id": "rel-020",
+      "type": "relationship",
+      "source_id": "roof-age-risk",
+      "target_id": "effective-date-scoping",
+      "relation": "constrained_by",
+      "reason": "The H3 15-year threshold took effect on 1 March 2026 and applies to new business. It does not reach back onto in-force policies written before the zone model existed.",
+      "source_ids": ["INS-SYN-004", "INS-SYN-013", "INS-SYN-018"],
+      "confidence": 0.94
+    },
+    {
+      "id": "rel-021",
+      "type": "relationship",
+      "source_id": "actual-cash-value",
+      "target_id": "superseded-source",
+      "relation": "definition_changed_by",
+      "reason": "The operational meaning of an ACV payment changed between policy v1.1 (final settlement) and v1.2 (initial payment, later supplemented). The term did not change; the consequence did.",
+      "source_ids": ["INS-SYN-001", "INS-SYN-009", "INS-SYN-019"],
+      "confidence": 0.93
+    },
+    {
+      "id": "rel-022",
+      "type": "relationship",
+      "source_id": "high-wind-zone-h3",
+      "target_id": "underwriting-referral",
+      "relation": "triggers",
+      "reason": "A property in H3 with a roof covering over 15 years is a mandatory senior-underwriter referral.",
+      "source_ids": ["INS-SYN-011"],
+      "confidence": 0.95
+    },
+    {
+      "id": "rel-023",
+      "type": "relationship",
+      "source_id": "provenance-requirement",
+      "target_id": "human-validation-point",
+      "relation": "enables",
+      "reason": "A reviewer cannot provide meaningful involvement unless the evidence behind the recommendation is visible to them. Provenance is what makes the validation point more than a confirm button.",
+      "source_ids": ["INS-SYN-015", "INS-SYN-016", "INS-SYN-017"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-024",
+      "type": "relationship",
+      "source_id": "continuous-seepage",
+      "target_id": "human-validation-point",
+      "relation": "requires_validation_by",
+      "reason": "A finding of continuous seepage leads toward declinature, which is a coverage determination reserved to a claims professional. The assistant may present the indicators; it may not decline.",
+      "source_ids": ["INS-SYN-014", "INS-SYN-016"],
+      "confidence": 0.97
+    },
+    {
+      "id": "rel-025",
+      "type": "relationship",
+      "source_id": "roof-age-risk",
+      "target_id": "high-wind-zone-h3",
+      "relation": "explained_by",
+      "reason": "The rationale for the 15-year figure survives only in an email: between 15 and 20 years, covering displacement in the severe band runs about 3.4x the standard band. Below 15 the bands converge; above 20 both are bad. No policy document records this.",
+      "source_ids": ["INS-SYN-018"],
+      "confidence": 0.88
+    },
+    {
+      "id": "rel-026",
+      "type": "relationship",
+      "source_id": "trace-and-access",
+      "target_id": "provenance-requirement",
+      "relation": "illustrates",
+      "reason": "The contradiction was only findable because both statements retained their source and effective date. Two undated summaries of the same topic would have looked like a paraphrase, not a conflict.",
+      "source_ids": ["INS-SYN-017", "INS-SYN-020"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rel-027",
+      "type": "relationship",
+      "source_id": "claim-triage-level",
+      "target_id": "human-validation-point",
+      "relation": "requires_validation_by",
+      "reason": "A handler must adopt the proposed level. The working group's reasoning: the proposals are trustworthy precisely because handlers read the intake themselves, so automating the adoption would remove the thing that makes the proposals good.",
+      "source_ids": ["INS-SYN-020"],
+      "confidence": 0.96
+    },
+    {
+      "id": "rel-028",
+      "type": "relationship",
+      "source_id": "wear-and-tear-exclusion",
+      "target_id": "continuous-seepage",
+      "relation": "commonly_confused_with",
+      "reason": "Both involve deterioration, and both appear in CLM-1042 and CLM-1155. But wear and tear excludes a component while leaving the resulting damage payable; continuous seepage excludes the damage itself. Conflating them produces wrong declinatures in both directions.",
+      "source_ids": ["INS-SYN-007", "INS-SYN-012", "INS-SYN-005", "INS-SYN-014"],
+      "confidence": 0.89
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "rcv-vs-acv",
+      "type": "comparison",
+      "title": "RCV vs ACV",
+      "subjects": ["replacement-cost-value", "actual-cash-value"],
+      "dimensions": [
+        {
+          "name": "Depreciation",
+          "replacement-cost-value": "Not deducted",
+          "actual-cash-value": "Deducted"
+        },
+        {
+          "name": "Typical role",
+          "replacement-cost-value": "Repair or replacement estimate",
+          "actual-cash-value": "Possible initial payment basis"
+        },
+        {
+          "name": "Later adjustment",
+          "replacement-cost-value": "May define the upper covered repair basis",
+          "actual-cash-value": "May be supplemented by recoverable depreciation (v1.2 onwards only)"
+        },
+        {
+          "name": "Other names in circulation",
+          "replacement-cost-value": "RCV",
+          "actual-cash-value": "ACV, cash settlement basis, depreciated value"
+        }
+      ],
+      "source_ids": ["INS-SYN-001", "INS-SYN-006", "INS-SYN-019"]
+    },
+    {
+      "id": "policy-v1-1-vs-v1-2",
+      "type": "comparison",
+      "title": "Policy Overview v1.1 vs v1.2 - Settlement Basis",
+      "subjects": ["INS-SYN-009", "INS-SYN-001"],
+      "dimensions": [
+        {
+          "name": "In force",
+          "INS-SYN-009": "1 January 2025 to 31 December 2025",
+          "INS-SYN-001": "1 January 2026 onwards"
+        },
+        {
+          "name": "Initial payment",
+          "INS-SYN-009": "Actual Cash Value",
+          "INS-SYN-001": "Actual Cash Value"
+        },
+        {
+          "name": "Depreciation recoverable",
+          "INS-SYN-009": "No. ACV was the final settlement.",
+          "INS-SYN-001": "Yes, against accepted repair evidence."
+        },
+        {
+          "name": "Which applies",
+          "INS-SYN-009": "Losses with a date of loss before 1 January 2026",
+          "INS-SYN-001": "Losses with a date of loss on or after 1 January 2026"
+        }
+      ],
+      "source_ids": ["INS-SYN-001", "INS-SYN-009", "INS-SYN-012", "INS-SYN-019"],
+      "why_this_page_exists": "The term ACV appears in both versions and means the same thing in both. What changed is what happens next. A retrieval system that matches on the term will happily quote the wrong version, and the answer will look completely reasonable."
+    },
+    {
+      "id": "clm-1042-vs-clm-1155",
+      "type": "comparison",
+      "title": "CLM-1042 vs CLM-1155 - The Sudden Failure Test",
+      "subjects": ["INS-SYN-005", "INS-SYN-014"],
+      "dimensions": [
+        {
+          "name": "Failure event",
+          "INS-SYN-005": "Datable. Supply connector failed; flow stopped in ~40 minutes.",
+          "INS-SYN-014": "None identified. No burst, split or sudden failure anywhere."
+        },
+        {
+          "name": "Deterioration present",
+          "INS-SYN-005": "Yes - localized corrosion on the failed fitting.",
+          "INS-SYN-014": "Yes - perished sealant, mould, decayed joist face."
+        },
+        {
+          "name": "Damage pattern",
+          "INS-SYN-005": "Confined to the water path.",
+          "INS-SYN-014": "Two drying rings, prolonged moisture readings."
+        },
+        {
+          "name": "Source of escape",
+          "INS-SYN-005": "Fixed plumbing installation.",
+          "INS-SYN-014": "Shower tray sealant - a maintenance item, not a fixed installation."
+        },
+        {
+          "name": "Provisional position",
+          "INS-SYN-005": "Engages sudden-and-accidental cover. The corroded connector itself is excluded; the resulting damage is not.",
+          "INS-SYN-014": "Appears to fall outside the cover. Provisional only - declinature requires a professional determination."
+        }
+      ],
+      "source_ids": ["INS-SYN-005", "INS-SYN-007", "INS-SYN-012", "INS-SYN-014"],
+      "why_this_page_exists": "Deterioration is present in both claims. A system that keys on 'corrosion' or 'wear and tear' will reach the wrong answer on one of them. The discriminating question is whether a datable failure event occurred at all."
+    },
+    {
+      "id": "wind-zones",
+      "type": "comparison",
+      "title": "High-Wind Zones H1 / H2 / H3",
+      "subjects": ["high-wind-zone-classification", "high-wind-zone-h3"],
+      "dimensions": [
+        {
+          "name": "H1 - Standard",
+          "high-wind-zone-classification": "Peak gust below 32 m/s",
+          "high-wind-zone-h3": "No additional inspection requirement"
+        },
+        {
+          "name": "H2 - Elevated",
+          "high-wind-zone-classification": "Peak gust 32 to 38 m/s",
+          "high-wind-zone-h3": "No additional requirement at present. Under review."
+        },
+        {
+          "name": "H3 - Severe",
+          "high-wind-zone-classification": "Peak gust 38 m/s or above, or coastal band within 3 km on an exposed aspect",
+          "high-wind-zone-h3": "Inspection above 15 years, new business only"
+        }
+      ],
+      "source_ids": ["INS-SYN-010", "INS-SYN-004"]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "h3-roof-inspection-threshold",
+      "type": "decision",
+      "title": "H3 Roof Inspection Threshold",
+      "summary": "For new Hearthmere business in zone H3, request a roof inspection when the primary roof covering is more than 15 years old. Outside H3, the general threshold of more than 20 years remains in force unless another risk factor justifies earlier inspection.",
+      "status": "active",
+      "effective_date": "2026-03-01",
+      "scope": "New business only. Zone H3 only. Does not apply to in-force policies written before the zone model existed.",
+      "rationale": "Between 15 and 20 years, the frequency of total or near-total covering displacement in the severe-wind band runs at roughly 3.4x the standard band at the same roof age. Below 15 years the bands converge; above 20 years both are poor. The 15-to-20 window in the severe band was the blind spot: inside the general threshold, so never inspected, and displacing. The figure is not a view that 15-year-old roofs are generally unsafe.",
+      "rationale_source": "INS-SYN-018",
+      "accountable_owner": "D. Lindqvist (Head of Property Underwriting)",
+      "source_ids": ["INS-SYN-003", "INS-SYN-004", "INS-SYN-010", "INS-SYN-018"],
+      "why_this_page_exists": "The author of the rationale predicted, in writing, that people would read the number without the qualifier and apply 15 years to the whole book. A retrieval system that returns the update chunk alone does exactly that."
+    },
+    {
+      "id": "ai-may-propose-not-assign-triage",
+      "type": "decision",
+      "title": "The Assistant May Propose a Triage Level, Not Assign One",
+      "summary": "The AI assistant may propose any triage level and must show the intake evidence supporting the proposal. It may not assign a triage level. This applies to all levels, including Level 1. Adoption is recorded against the handler.",
+      "status": "active",
+      "effective_date": "2026-05-06",
+      "rationale": "Handlers currently adopt the proposed level in roughly 90% of cases. That figure is only trustworthy because handlers independently read the intake. Automating the assignment would remove the review that makes the proposals good, while inheriting the credibility those proposals earned under review. The working group treated this as a general principle, not a claims-specific one.",
+      "rationale_source": "INS-SYN-020",
+      "accountable_owner": "P. Nowak (Compliance)",
+      "source_ids": ["INS-SYN-002", "INS-SYN-016", "INS-SYN-020"]
+    },
+    {
+      "id": "superseded-docs-remain-retrievable",
+      "type": "decision",
+      "title": "Superseded Documents Remain Retrievable but Must Be Marked",
+      "summary": "Superseded documents stay in the index, because losses that occurred while they were in force are still assessed against them. Any result drawn from a superseded document must be visibly marked as superseded, with the identifier of the superseding document and the date.",
+      "status": "active",
+      "effective_date": "2026-05-06",
+      "rationale": "Deleting superseded material would make historic claims unassessable. Leaving it unmarked makes it indistinguishable from current guidance. The date of loss, not today's date, determines which version applies.",
+      "rationale_source": "INS-SYN-020",
+      "accountable_owner": "R. Achebe (Claims Operations)",
+      "source_ids": ["INS-SYN-009", "INS-SYN-016", "INS-SYN-017", "INS-SYN-020"]
+    },
+    {
+      "id": "trace-and-access-interim-referral",
+      "type": "decision",
+      "title": "Interim Control - Refer All Trace-and-Access Questions",
+      "summary": "Pending resolution of the trace-and-access contradiction, handlers refer all trace-and-access questions. No figure is to be communicated to a policyholder or a broker.",
+      "status": "active-interim",
+      "effective_date": "2026-05-06",
+      "expires_on_resolution_of": "con-001",
+      "rationale": "Two current documents give different answers and neither supersedes the other. Under Veyland Circular 2026/03 section 5 the inconsistency must be surfaced and resolved by an accountable person, not settled by whoever happens to be reading. Quoting either figure to a customer would be quoting a position the firm has not taken.",
+      "rationale_source": "INS-SYN-020",
+      "accountable_owner": "Y. Tanaka (Product)",
+      "source_ids": ["INS-SYN-020"]
+    },
+    {
+      "id": "roof-evidence-independence",
+      "type": "decision",
+      "title": "The Installing Contractor Is Not an Independent Inspector",
+      "summary": "A roof inspection report produced by the contractor who installed or repaired the roof is not acceptable as an independent inspection. It may still be accepted as evidence of the installation date.",
+      "status": "active",
+      "effective_date": "2026-02-01",
+      "rationale": "Conflict of interest. The distinction matters because the same document can be inadmissible for one purpose and perfectly good for another.",
+      "rationale_source": "INS-SYN-021",
+      "accountable_owner": "Underwriting Operations",
+      "source_ids": ["INS-SYN-003", "INS-SYN-021"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "con-001",
+      "type": "contradiction",
+      "title": "Trace and Access - Standard Cover or Paid Endorsement?",
+      "status": "unresolved",
+      "severity": "high",
+      "concept_ids": ["trace-and-access"],
+      "raised_in": "INS-SYN-020",
+      "raised_on": "2026-05-06",
+      "accountable_owner": "Y. Tanaka (Product)",
+      "statements": [
+        {
+          "source_id": "INS-SYN-012",
+          "locator": "Chapter 7.3",
+          "effective_date": "2025-11-01",
+          "status": "current",
+          "statement": "Trace-and-access costs are covered as standard under Hearthmere, up to EUR 5,000. Handlers should authorize reasonable expenditure up to this limit without referral."
+        },
+        {
+          "source_id": "INS-SYN-008",
+          "locator": "HS-TA-01",
+          "effective_date": "2026-01-01",
+          "status": "current",
+          "statement": "Trace and access is an optional endorsement (HS-TA-01), limit EUR 5,000, indicative premium EUR 24. Where it does not appear on the policy schedule, trace-and-access costs are not payable."
+        }
+      ],
+      "why_not_resolved": "Both documents are current. Neither supersedes the other. They were written by different teams. The Endorsement Catalogue is the more recent document, but recency is not applicability, and Veyland Circular 2026/03 section 5 specifically identifies 'select the more recent rule' as a risk rather than a resolution. The decision has pricing, reserving and customer-fairness consequences that sit outside the working group's authority.",
+      "consequences": [
+        "Handlers are receiving two different answers depending on which document they open.",
+        "If trace and access has been sold as an endorsement to some policyholders while being paid as standard to others, there is both a pricing question and a fairness question.",
+        "CLM-1155 has an open policyholder question about the leak-detection survey cost that cannot be answered until this is resolved."
+      ],
+      "open_actions": [
+        "ACTION 1 (Y. Tanaka, due 2026-05-20): establish how many in-force policies carry HS-TA-01 and how many trace-and-access payments have been made to policies without it.",
+        "ACTION 2 (P. Nowak, due 2026-05-20): advise on the customer-fairness position pending resolution.",
+        "ACTION 3 (immediate): refer all trace-and-access questions. No figure to be communicated."
+      ],
+      "system_behaviour": "The assistant surfaced this conflict rather than choosing between the two statements. The working group recorded that as the correct behaviour. The system must continue to return both statements with their sources and effective dates, and must state that the position is unresolved.",
+      "source_ids": ["INS-SYN-008", "INS-SYN-012", "INS-SYN-014", "INS-SYN-015", "INS-SYN-020"]
+    },
+    {
+      "id": "con-002",
+      "type": "contradiction",
+      "title": "H2 Inspection Requirement - Silent or Simply Absent?",
+      "status": "monitoring",
+      "severity": "low",
+      "concept_ids": ["high-wind-zone-classification"],
+      "raised_in": "INS-SYN-010",
+      "raised_on": "2026-03-01",
+      "accountable_owner": "M. Oyelaran (Catastrophe Risk)",
+      "statements": [
+        {
+          "source_id": "INS-SYN-010",
+          "locator": "Zone definitions",
+          "effective_date": "2026-03-01",
+          "status": "current",
+          "statement": "H2 - Elevated exposure. No additional roof inspection requirement at present. Under review."
+        },
+        {
+          "source_id": "INS-SYN-018",
+          "locator": "Portfolio analysis",
+          "effective_date": "2026-01-22",
+          "status": "current",
+          "statement": "The loss-frequency analysis compared the severe band against the standard band. It does not report a finding for the elevated band."
+        }
+      ],
+      "why_not_resolved": "This is not a conflict between two rules; it is an absence. The register says H2 is under review, and the analysis that justified the H3 threshold does not appear to have examined H2 separately. The wiki records it so that 'no requirement' is not mistaken for 'requirement considered and rejected'.",
+      "consequences": [
+        "An answer stating that H2 has no inspection requirement is correct but incomplete without the note that the question is open."
+      ],
+      "open_actions": [
+        "Confirm whether the 15-to-20-year displacement analysis was run for the elevated band."
+      ],
+      "system_behaviour": "Answers about H2 inspection requirements should carry the under-review qualifier.",
+      "source_ids": ["INS-SYN-010", "INS-SYN-018"]
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "oq-001",
+      "type": "open_question",
+      "title": "Is the leak-detection survey cost on CLM-1155 payable?",
+      "question": "The policyholder on CLM-1155 has asked whether the cost of the leak-detection survey itself is payable. This depends on the trace-and-access position.",
+      "status": "blocked",
+      "blocked_by": "con-001",
+      "raised_in": "INS-SYN-014",
+      "source_ids": ["INS-SYN-014", "INS-SYN-020"],
+      "note": "Cannot be answered until con-001 is resolved. Under the Fair Claims Handling Standard the customer must be told the position is being established and given a timeframe - not given a figure and not told a decision has been made."
+    },
+    {
+      "id": "oq-002",
+      "type": "open_question",
+      "title": "How should in-force policies written before the zone model be treated at renewal?",
+      "question": "The H3 threshold applies to new business. CLM-1108 is a policy written in September 2025, before any zone existed, on a property that would now be H3. What happens at its renewal?",
+      "status": "open",
+      "raised_in": "INS-SYN-013",
+      "accountable_owner": "D. Lindqvist (Head of Property Underwriting)",
+      "source_ids": ["INS-SYN-004", "INS-SYN-010", "INS-SYN-013", "INS-SYN-018"],
+      "note": "INS-SYN-018 is explicit that the threshold must not be retro-fitted onto in-force policies. It is silent on renewal, which is the moment the policy is rewritten."
+    },
+    {
+      "id": "oq-003",
+      "type": "open_question",
+      "title": "Was the 15-to-20-year displacement analysis run for zone H2?",
+      "question": "The rationale for H3 rests on a comparison between the severe and standard bands. It is not clear whether the elevated band was examined.",
+      "status": "open",
+      "blocked_by": "con-002",
+      "raised_in": "INS-SYN-010",
+      "accountable_owner": "M. Oyelaran (Catastrophe Risk)",
+      "source_ids": ["INS-SYN-010", "INS-SYN-018"]
+    },
+    {
+      "id": "oq-004",
+      "type": "open_question",
+      "title": "When should a wiki update require human approval rather than automatic application?",
+      "question": "The Knowledge Provenance Standard sets the principle - definitions, rules, scopes, effective dates and conflict resolutions require approval; backlinks and non-conflicting aliases do not. The boundary cases have not been enumerated.",
+      "status": "open",
+      "raised_in": "INS-SYN-017",
+      "accountable_owner": "S. Halvorsen (Data & AI)",
+      "source_ids": ["INS-SYN-017"]
+    }
+  ],
+  "processes": [
+    {
+      "id": "property-claim-triage",
+      "type": "process",
+      "title": "Property Claim Triage",
+      "summary": "First-notice-of-loss triage for residential property claims. The assistant assembles the intake, identifies missing information and proposes a level with its supporting evidence. A handler adopts, modifies or rejects the proposal.",
+      "steps": [
+        "Capture the required intake: policy and property identifier, date and time of loss, reported cause, safety and habitability status, photographs where safe, mitigation already completed, prior related losses.",
+        "The assistant summarizes the intake and flags missing required information.",
+        "The assistant retrieves the applicable policy and manual passages, using the DATE OF LOSS to select the policy version in force at that time.",
+        "The assistant proposes a triage level and shows the intake evidence supporting it.",
+        "A handler reads the intake and adopts, modifies or rejects the proposed level. This is the Human Validation Point. Adoption is recorded against the handler.",
+        "Any safety concern, structural issue or vulnerable-customer situation is escalated to a human immediately, regardless of the proposed level."
+      ],
+      "levels": {
+        "Level 1 - Standard": "Minor visible damage, no safety concern, no continuing water entry, estimated exposure below EUR 5,000.",
+        "Level 2 - Priority": "Continuing water entry, temporary accommodation may be needed, multiple rooms affected, or exposure between EUR 5,000 and EUR 25,000.",
+        "Level 3 - Urgent": "Fire, structural instability, major flooding, possible injury, vulnerable customer, or exposure above EUR 25,000."
+      },
+      "boundary": "The assistant may not assign a triage level, including Level 1. It may not determine coverage, decline a claim, assess fraud, or tell a customer a decision has been made.",
+      "source_ids": ["INS-SYN-002", "INS-SYN-005", "INS-SYN-013", "INS-SYN-014", "INS-SYN-016", "INS-SYN-020"]
+    },
+    {
+      "id": "roof-underwriting-inspection",
+      "type": "process",
+      "title": "Roof Inspection Requirement at Underwriting",
+      "summary": "Determining whether a new Hearthmere risk requires a roof inspection, and what discharges the requirement.",
+      "steps": [
+        "Resolve the property geocode against the hazard grid to obtain the wind zone (H1, H2 or H3) from the classification register.",
+        "Establish the age of the primary roof covering from acceptable evidence. The age of the building, the policyholder's recollection, and an undated photograph do not establish it.",
+        "Apply the threshold for the zone: above 20 years generally; above 15 years in H3, for new business.",
+        "If the threshold is exceeded and no satisfactory inspection report is held, raise a mandatory senior-underwriter referral.",
+        "A satisfactory report must come from an approved surveyor - not from the contractor who installed the roof - and is valid for 24 months.",
+        "Where two guidelines appear to conflict, refer. Do not silently choose the more recent one."
+      ],
+      "boundary": "Automated tooling may assemble the evidence pack, identify the applicable threshold, flag missing evidence, propose a referral and surface conflicting rules. It may not accept, decline, postpone or rate a risk, waive an inspection, resolve a guideline conflict, or assign a wind zone.",
+      "source_ids": ["INS-SYN-003", "INS-SYN-004", "INS-SYN-010", "INS-SYN-011", "INS-SYN-021"]
+    }
+  ]
+}
